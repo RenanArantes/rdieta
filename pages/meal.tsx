@@ -8,21 +8,21 @@ import { Button } from '../components/Button'
 import { MealForm } from '../components/forms/MealForm'
 import { MealUpdateForm } from '../components/forms/MealUpdateForm'
 import { List } from '../components/List'
+import MacrosInformer from '../components/MacrosInformer'
 import { Subtitle } from '../components/Subtitle'
 import { Title } from '../components/Title'
 import { DietContext } from '../contexts/Diet'
 import { MealContext } from '../contexts/Meal'
 import {
-  DietContainer,
-  MacrosContainer,
-  MealContainer,
-  MealFunctionsContainer,
-  MealHeader,
-  MealInfoContainer,
-  MealListContainer,
+    DietContainer,
+    MacrosContainer,
+    MealContainer,
+    MealFunctionsContainer,
+    MealHeader,
+    MealInfoContainer,
+    MealListContainer,
 } from '../styles/pages/meal'
 import roundedDivision from '../utils/roundedDivision'
-import MacrosInformer from '../components/MacrosInformer'
 
 interface DietProps {
   foods: Food[]

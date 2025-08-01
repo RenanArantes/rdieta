@@ -26,6 +26,19 @@ export const GlobalStyle = createGlobalStyle`
     font-size: 1rem;
   }
 
+  /* Media Queries para Responsividade */
+  @media (max-width: 768px) {
+    body, input, button, select {
+      font-size: 0.9rem;
+    }
+  }
+
+  @media (max-width: 480px) {
+    body, input, button, select {
+      font-size: 0.8rem;
+    }
+  }
+
   /* largura da barra */
   ::-webkit-scrollbar {
     width: 12px;
